@@ -1,0 +1,1 @@
+points = lerp(points, global.poinst, .05)
